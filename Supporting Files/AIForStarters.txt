@@ -1,0 +1,48 @@
+**Title: AI for Starters**
+
+**Target Audience:** 
+This course is tailored for beginners who are curious about artificial intelligence and want to understand its basic concepts and applications. Ideal participants include students, professionals from non-technical backgrounds, and anyone interested in exploring the world of AI.
+
+**Duration:** 
+3 days
+
+**Course Overview:**
+This 3-day introductory course provides a foundational understanding of artificial intelligence. Participants will learn about the history, key concepts, and practical applications of AI. By the end of the course, attendees will have a solid grasp of AI basics and be able to identify potential AI use cases in various fields.
+
+**Day 1: Introduction to Artificial Intelligence**
+- What is AI? Definitions and history
+- Key concepts: machine learning, deep learning, neural networks
+- Overview of AI applications in different industries
+- Introduction to AI tools and platforms
+
+**Day 2: Understanding Machine Learning**
+- Basics of machine learning: supervised vs. unsupervised learning
+- Common algorithms: decision trees, k-nearest neighbors, linear regression
+- Hands-on session: building a simple machine learning model
+- Ethical considerations in AI
+
+**Day 3: AI in Action**
+- Case studies of AI in real-world scenarios
+- Introduction to natural language processing (NLP) and computer vision
+- Future trends in AI
+- Final project: Identifying an AI use case and proposing a solution
+
+**Learning Outcomes:**
+- Understand the fundamental concepts and history of AI
+- Differentiate between various types of machine learning
+- Gain hands-on experience with basic machine learning models
+- Recognize ethical considerations and potential impacts of AI
+- Identify and propose AI solutions for real-world problems
+
+**Prerequisites:**
+- No prior knowledge of AI or programming required
+- Basic understanding of high school-level mathematics
+
+**Materials Provided:**
+- Course slides and notes
+- Access to AI tools and platforms for practice
+- Additional reading materials and resources for further learning
+
+**Instructor:**
+Dr. Marshal Mathers, PhD in Artificial Intelligence with extensive experience in AI research and education.
+
